@@ -125,6 +125,32 @@ export const projects = [
   //   github: '',
   // },
   {
+    title: 'Fariin - Words to remember',
+    des: 'A platform for sending heartfelt messages that open like a sealed letter. Customers write a message, choose from six animated themes, fonts, colours and an optional photo, then get a private link and a matching styled QR code to print on a card or tuck into a gift. Includes a step-by-step editor with live preview, a mobile app, an admin console for verifying payments and designing QR codes, and an API that automatically removes expired messages and their media. Available in English and Somali.',
+    img: [
+      '/fariin-main.png',
+      '/fariin (1).png',
+      '/fariin (2).png',
+      '/fariin (3).png',
+      '/fariin (4).png',
+      '/fariin (5).png',
+      '/fariin (6).png',
+      '/fariin (7).png',
+    ],
+    iconLists: [
+      'react',
+      'tailwind',
+      'typescript',
+      'framer',
+      'express',
+      'mongo',
+      'cloudinary',
+      'vercel',
+    ],
+    link: 'https://fariin.app/',
+    github: '',
+  },
+  {
     title: 'ARMenu - Online Ordering System',
     des: 'A modern QR code-based restaurant ordering system that lets customers browse digital menus, view dishes as interactive 3D models in augmented reality, and place orders directly from their phones. ARMenu enhances the dining experience by making menu exploration more engaging, informative, and contactless.',
     img: [
@@ -290,11 +316,59 @@ export const testimonials = [
     name: 'Abdirahman Mahamed',
     title: 'Administrator, Tacab College',
   },
+  {
+    quote:
+      'Suhayb is really a good developer with communication and good to work with',
+    name: 'Faysal Dable',
+    title: 'Manager, FDG Workshop',
+  },
 ]
 
 export const workExperience = [
   {
     id: 1,
+    title: 'Fariin',
+    desc: 'Built and launched Fariin, a platform for sending heartfelt messages that open like a sealed letter with a matching QR code. It grew to over 1,000 users, 500+ messages created, 10K+ web views, and 160K+ views on TikTok.',
+    features: [
+      'Grew the platform to over 1,000 users and more than 500 messages created',
+      'Reached over 10K web views and over 160K views on TikTok',
+      'Built a step-by-step message editor with live preview, six animated themes, custom fonts, colours, and photos',
+      'Generated private message links with styled QR codes to print on cards or add to gifts',
+      'Built a mobile app (Expo) and website sharing one account system (Clerk) and one API',
+      'Developed an admin console for verifying payments, managing messages, and designing QR codes',
+      'Built an Express + MongoDB API with Cloudinary media storage and automatic cleanup of expired messages',
+      'Supported English and Somali across the website and app',
+    ],
+    date: 'October 2026 – Present',
+    role: 'Founder & Full-stack Developer',
+    links: [
+      {
+        label: 'Website',
+        url: 'https://fariin.app/',
+      },
+    ],
+  },
+  {
+    id: 2,
+    title: 'FDG Workshop',
+    desc: 'Built a full-stack workshop management system for a car repair workshop, with a web admin dashboard and a mobile app to manage customers, cars, jobs, employees, payments, and receipts.',
+    features: [
+      'Built a full-stack workshop management system with a React web dashboard, an Expo mobile app, and an Express + PostgreSQL (Prisma) API',
+      'Managed customers and their cars, including make, model, year, plate number, and VIN',
+      'Created job tracking with job types, scheduling, durations, and statuses (Pending, In Progress, Completed, Cancelled)',
+      'Assigned employees to jobs with per-job work descriptions and employee pay',
+      'Tracked customer payments with partial and full payment status, unpaid balances, and printable receipts',
+      'Built employee payout tracking so admins can record and review what each employee has been paid',
+      'Implemented secure authentication with Argon2 password hashing, JWT, and role-based access (Admin, Employee)',
+      'Sent real-time push notifications to employees about job assignments using Expo notifications',
+      'Designed dashboard and reports with charts for job status, payment status, and most common job types',
+    ],
+    date: 'August 2026 – September 2026',
+    role: 'Full-stack Developer',
+    links: [],
+  },
+  {
+    id: 3,
     title: 'Tacab College',
     desc: 'Developed a full-stack Student Management System with exam, payment, and student management features, including secure authentication and analytics dashboard.',
     features: [
@@ -313,7 +387,7 @@ export const workExperience = [
     links: [],
   },
   {
-    id: 2,
+    id: 4,
     title: 'Xalkadoon Hackathon',
     desc: 'Built a geospatial decision-support system to identify optimal dam locations in Somaliland using environmental and terrain data analysis.',
     features: [
@@ -329,7 +403,7 @@ export const workExperience = [
     links: [],
   },
   {
-    id: 3,
+    id: 5,
     title: 'Upwork',
     desc: 'Worked as a freelance frontend developer on Upwork, delivering high-quality web solutions while maintaining a 100% Job Success Score and excellent client feedback.',
     features: [
@@ -346,7 +420,7 @@ export const workExperience = [
     links: [],
   },
   {
-    id: 4,
+    id: 6,
     title: 'Open Tarteel',
     desc: 'Contributed to Open Tarteel, an open-source Progressive Web App for exploring Quran recitations. Improved the frontend by modernizing the UI, enhancing visual consistency, and implementing smoother loading experiences for better usability.',
     features: [
@@ -363,7 +437,7 @@ export const workExperience = [
     links: [],
   },
   {
-    id: 5,
+    id: 7,
     title: 'TikTok',
     desc: 'Created educational software development content focused on web development, programming, and modern technologies, building a rapidly growing audience with strong engagement in a short period.',
     features: [
