@@ -3,6 +3,7 @@ import { FaGithub, FaLinkedin, FaWhatsapp } from 'react-icons/fa'
 export const navItems = [
   { name: 'About', link: '#about' },
   { name: 'Projects', link: '#projects' },
+  { name: 'Clients', link: '#clients' },
   { name: 'Testimonials', link: '#testimonials' },
   { name: 'Contact', link: '#contact' },
 ]
@@ -296,6 +297,18 @@ export const projects = [
     link: '',
     github: 'https://github.com/DrZiMo/watch-tracker-api-golang',
   },
+]
+
+// Set `logo` to an image path in /public (e.g. '/clients/roonpay.png') once available.
+// While empty, the client's initials are shown as a placeholder.
+export const clients: { name: string; logo: string }[] = [
+  { name: 'AfriSweet Candy Manufacturing', logo: '/clients/afriSweet.png' },
+  { name: 'Master Solutions', logo: '/clients/master solution.jpg' },
+  { name: 'RoomPay', logo: '/clients/RoomPay.png' },
+  { name: 'Tacab College', logo: '/clients/tacab collage.jpg' },
+  { name: 'FDG Workshop', logo: '/clients/fdg.jpg' },
+  { name: 'Open Tarteel', logo: '/clients/open tarteel.png' },
+  { name: 'Qorshayn', logo: '/clients/qorsheyn.png' },
 ]
 
 export const testimonials = [
