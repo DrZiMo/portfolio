@@ -23,12 +23,13 @@ const Clients = () => {
                 'linear-gradient(135deg, rgba(4,7,29,1) 0%, rgba(12,14,35,1) 70%, rgba(79,70,229,0.15) 100%)',
             }}
           >
-            <div className='flex h-16 w-16 items-center justify-center overflow-hidden rounded-full border border-white/[0.15] bg-black-200 md:h-20 md:w-20'>
+            <div className='flex h-20 w-20 items-center justify-center overflow-hidden rounded-2xl bg-white shadow-lg shadow-black/40 ring-1 ring-white/10 transition-transform duration-300 group-hover:scale-105 md:h-24 md:w-24'>
               {client.logo ? (
                 <img
                   src={client.logo}
                   alt={`${client.name} logo`}
-                  className='h-full w-full object-contain p-2'
+                  loading='lazy'
+                  className='h-full w-full object-cover'
                 />
               ) : (
                 <span className='text-lg font-bold text-purple md:text-xl'>
