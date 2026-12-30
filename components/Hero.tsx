@@ -79,9 +79,7 @@ const Hero = () => {
                     position='right'
                   />
                 </Link>
-                <a href='/CV.pdf' download>
-                  <GradientButton title='Download Resume' />
-                </a>
+                <GradientButton title='Download Resume' disabled />
               </div>
             </div>
             <div className='relative h-full flex items-center shrink-0 lg:w-[35%]'>
